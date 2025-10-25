@@ -1,0 +1,96 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 800px;
+  margin: 20px auto;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+}
+
+h2 {
+  margin-top: 20px;
+  color: #555;
+}
+
+input, textarea, button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+button {
+  background-color: #007BFF;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+.user-info {
+  background-color: #e9f7fe;
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+  text-align: right;
+}
+
+.tema {
+  margin-top: 20px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  background-color: #fafafa;
+}
+
+.tema h3 {
+  margin: 0 0 10px 0;
+  color: #333;
+}
+
+.tema p {
+  margin: 0 0 10px 0;
+  color: #555;
+}
+
+.tema .autor {
+  font-size: 12px;
+  color: #777;
+  margin-top: 10px;
+}
+
+.respuesta {
+  margin-top: 10px;
+  padding: 10px;
+  background-color: #eee;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.respuesta .autor {
+  font-size: 12px;
+  color: #777;
+}
+
+/* Estilo para mensajes de autenticación */
+#auth-message {
+  color: red;
+  margin-top: 10px;
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Foro de mi Canal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Foro de mi Canal</h1>
+    
+    <!-- Sistema de login/registro -->
+    <div id="auth-section">
+      <h2>Iniciar Sesión</h2>
+      <input type="text" id="username" placeholder="Nombre de usuario">
+      <input type="password" id="password" placeholder="Contraseña">
+      <button onclick="login()">Iniciar Sesión</button>
+      <button onclick="register()">Registrarse</button>
+      <p id="auth-message"></p>
+    </div>
+
+    <!-- Panel principal (oculto hasta login) -->
+    <div id="main-section" style="display: none;">
+      <div class="user-info">
+        <span>Bienvenido, <span id="current-user"></span> | 
+        <button onclick="logout()">Cerrar Sesión</button></span>
+      </div>
+
+      <div class="crear-tema">
+        <h2>Crear nuevo tema</h2>
+        <input type="text" id="titulo-tema" placeholder="Título del tema">
+        <textarea id="contenido-tema" placeholder="Contenido del tema"></textarea>
+        <button onclick="crearTema()">Publicar tema</button>
+      </div>
+
+      <div id="foro" class="foro">
+        <!-- Los temas se cargarán aquí con JS -->
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
